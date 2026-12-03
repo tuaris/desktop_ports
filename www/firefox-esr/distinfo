@@ -1,6 +1,6 @@
-TIMESTAMP = 1794952259
-SHA256 (firefox-153.8.0esr.source.tar.xz) = 824d5e0bbcae30825ee4ec3267d21018b01d33ac2fda50065de8c41153d4ec85
-SIZE (firefox-153.8.0esr.source.tar.xz) = 805385648
+TIMESTAMP = 1796228430
+SHA256 (firefox-153.9.0esr.source.tar.xz) = ddfc6ee6a3c1ee1af70630a09e1273325dfaec3de3ee42dd56e0c5397b04fd56
+SIZE (firefox-153.9.0esr.source.tar.xz) = 805155752
 SHA256 (ca-pacyworld.com.txt) = 2a5ea492bb86d7bcf07f0d46b74fa5793be9ba2f56224db9e21a895e26cfe914
 SIZE (ca-pacyworld.com.txt) = 7939
 SHA256 (ca-pacyworld_root.txt) = 7c7223ed3ec432daad2a9b190f738bd99fbb60d50c2db0103c0708d685f714e6
