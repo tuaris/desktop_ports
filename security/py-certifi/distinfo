@@ -1,6 +1,6 @@
-TIMESTAMP = 1792974438
-SHA256 (certifi-2026.10.23.tar.gz) = a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd
-SIZE (certifi-2026.10.23.tar.gz) = 136225
+TIMESTAMP = 1795453842
+SHA256 (certifi-2026.11.20.tar.gz) = af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e
+SIZE (certifi-2026.11.20.tar.gz) = 128901
 SHA256 (ca-pacyworld.com-der.txt) = febbd4daf5570404be947e1192922343a95bc6a382736d40b2455964e751a826
 SIZE (ca-pacyworld.com-der.txt) = 1644
 SHA256 (ca-pacyworld_root-der.txt) = e50cdd18e63c91a6e6cf44f348ed5cc119a796e987de28bef1393007db6910eb
